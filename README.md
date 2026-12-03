@@ -113,7 +113,7 @@ npm run install:all
    FRONTEND_ORIGIN=http://localhost:5173
    TRANSLATION_PROVIDER=auto
    GEMINI_API_KEY=your_api_key_here
-   GEMINI_MODEL=gemini-2.5-flash
+   GEMINI_MODEL=gemini-3.5-flash-lite
    ```
 
 > **Security Note:** Never put API keys in `frontend/` or commit `.env` files to Git. If API credentials are missing, the backend reports `configured: false` and returns HTTP `503 API_CREDENTIALS_MISSING` without producing fake translations, and the UI displays a configuration prompt.

@@ -38,7 +38,7 @@ export function loadConfig(env = process.env) {
     requestTimeoutMs: parsePositiveInt(env.REQUEST_TIMEOUT_MS, 20000),
     credentials: {
       geminiApiKey: (env.GEMINI_API_KEY || '').trim(),
-      geminiModel: (env.GEMINI_MODEL || 'gemini-2.5-flash').trim(),
+      geminiModel: (env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim(),
       openaiApiKey: (env.OPENAI_API_KEY || '').trim(),
       openaiBaseUrl: (env.OPENAI_BASE_URL || 'https://api.openai.com/v1').replace(/\/+$/, ''),
       openaiModel: (env.OPENAI_MODEL || 'gpt-4o-mini').trim(),

@@ -34,7 +34,11 @@ export async function postJsonWithTimeout(
         parsed?.message ||
         `${providerName} returned HTTP ${response.status}.`;
 
-      if (response.status === 401 || response.status === 403) {
+      if (
+        response.status === 401 ||
+        response.status === 403 ||
+        (response.status === 400 && /api key not valid/i.test(upstreamMessage))
+      ) {
         throw new AppError(
           401,
           'INVALID_API_KEY',
